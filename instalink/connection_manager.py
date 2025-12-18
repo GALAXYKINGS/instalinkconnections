@@ -94,9 +94,10 @@ class ConnectionManager:
     
     def diagnose(self) -> Dict:
         """Run diagnostics on all services."""
+        from datetime import datetime
         diagnostics = {
             "manager": self.name,
-            "timestamp": "current",
+            "timestamp": datetime.now().isoformat(),
             "services": {}
         }
         
